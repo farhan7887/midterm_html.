@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Welcome to Lumiere Atelier!</title>
+
+  <style>
+    body {
+      font-family: Georgia, serif;
+      background-color: #fdf6f0;
+      color: #3b2f2f;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav {
+      background-color: #2e1f14;
+      padding: 14px 30px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #f0c070;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 0.95em;
+    }
+    .contact-form {
+      max-width: 560px;
+      margin: 30px auto 0;
+      text-align: left;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group button {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #c9873b;
+      border-radius: 6px;
+      font-family: inherit;
+      box-sizing: border-box;
+    }
+
+    .form-group textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .form-group button {
+      background-color: #c9873b;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .form-group button:hover {
+      background-color: #b1732f;
+    }
+
+    .success-message {
+      color: #2d6a27;
+      margin-top: 12px;
+    }
+
+    .error-message {
+      color: #9c2418;
+      margin-top: 12px;
+    }
+
+    header {
+      background-color: #5c3d2e;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .brand-highlight {
+      color: #f0c070;
+      font-style: italic;
+    }
+
+    .divider {
+      width: 60px;
+      height: 2px;
+      background-color: #f0c070;
+      margin: 16px auto;
+    }
+
+    main {
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    h2 {
+      color: #5c3d2e;
+    }
+
+    .highlight-heading {
+      color: #c9873b;
+      font-style: italic;
+    }
+
+    img {
+      width: 350px;
+      border: 3px solid #c9873b;
+      border-radius: 8px;
+      margin: 20px 0;
+    }
+
+    .tag {
+      border: 1px solid #c9873b;
+      color: #5c3d2e;
+      padding: 5px 14px;
+      border-radius: 20px;
+      font-size: 0.85em;
+      margin: 4px;
+      display: inline-block;
+    }
+
+    footer {
+      background-color: #2e1f14;
+      color: #a07860;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      font-size: 0.9em;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#collection">Collection</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Hero Header -->
+  <header id="home">
+    <p>Est. 2018 — Luxury Ready-to-Wear</p>
+
+    <h1>
+      Welcome to
+      <span class="brand-highlight">Lumiere Atelier</span>!
+    </h1>
+
+    <div class="divider"></div>
+    <p>Crafted with passion. Worn with confidence.</p>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- About -->
+    <h2 id="about">Who We Are</h2>
+    <div class="divider"></div>
+    <p>
+      At <strong>Lumiere Atelier</strong>, we create from scratch!
+      Every stitch is intentional and every fabric carefully chosen
+      to make every woman feel effortlessly beautiful every day.
+    </p>
+
+    <br>
+
+    <!-- Signature Dress -->
+    <h2 id="collection">
+      Our Signature Elegant Dresses: <br>
+      <span class="highlight-heading">Maxi for Summer</span>
+    </h2>
+
+    <!-- Dress Image -->
+    <img
+      src="https://images.unsplash.com/photo-1612336307429-8a898d10e223?w=600&q=80"
+      alt="Ivory Summer Maxi Dress"
+    />
+
+    <!-- Dress Description -->
+    <p>
+      Trendy, breathable, and perfect to wear for summers.
+      Our maxi dress flows beautifully and keeps you cool
+      all day long — simple, elegant, and effortlessly chic.
+    </p>
+
+    <!-- Tags -->
+    <div style="margin-top: 16px;">
+      <span class="tag">Trendy</span>
+      <span class="tag">Breathable</span>
+      <span class="tag">Wear for Summer</span>
+      <span class="tag">Simple &amp; Elegant</span>
+    </div>
+
+    <section id="contact">
+      <h2>Contact Lumiere Atelier</h2>
+      <div class="divider"></div>
+      <p>
+        Have a question about custom tailoring, shipping, or styling?
+        Send us a message and we will respond within one business day.
+      </p>
+
+      <form id="contact-form" class="contact-form">
+        <div class="form-group">
+          <label for="contact-name">Name</label>
+          <input type="text" id="contact-name" name="contact-name" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label for="contact-email">Email</label>
+          <input type="email" id="contact-email" name="contact-email" placeholder="Your email" required>
+        </div>
+        <div class="form-group">
+          <label for="contact-note">Message</label>
+          <textarea id="contact-note" name="contact-note" placeholder="Tell us what you need" required></textarea>
+        </div>
+        <div class="form-group">
+          <button type="submit">Send Message</button>
+        </div>
+        <p id="contact-message"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; <span id="current-year">2026</span> Lumiere Atelier — All Rights Reserved</p>
+  </footer>
+
+  <script src="lumiere.js"></script>
+</body>
+</html>
